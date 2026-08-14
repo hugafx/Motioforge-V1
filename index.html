@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0d12">
+<title>MotionForge Studio</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+<header class="topbar">
+  <button class="icon" id="back">‹</button>
+  <div>
+    <div class="brand">MOTIONFORGE</div>
+    <div class="sub">Professional Animation Studio</div>
+  </div>
+  <div class="top-actions">
+    <button class="ghost" id="save">Save</button>
+    <button class="primary" id="export">Export</button>
+  </div>
+</header>
+
+<main>
+<section class="workspace">
+  <aside class="left-panel">
+    <div class="panel-title">Tools</div>
+    <button class="tool active" data-tool="select">↖ <span>Select</span></button>
+    <button class="tool" data-tool="draw">✎ <span>Draw</span></button>
+    <button class="tool" data-tool="eraser">⌫ <span>Eraser</span></button>
+    <button class="tool" data-tool="text">T <span>Text</span></button>
+    <button class="tool" data-tool="camera">◉ <span>Camera</span></button>
+    <button class="tool" data-tool="audio">♫ <span>Voice</span></button>
+  </aside>
+
+  <section class="stage-area">
+    <div class="stage-toolbar">
+      <button id="zoomOut">−</button><span id="zoom">100%</span><button id="zoomIn">+</button>
+      <span class="spacer"></span>
+      <button id="addLayer">＋ Layer</button>
+      <button id="addKey">◆ Keyframe</button>
+    </div>
+    <div class="canvas-wrap">
+      <canvas id="stage" width="1280" height="720"></canvas>
+      <div class="canvas-hint" id="hint">Tap Draw, then drag on the canvas</div>
+    </div>
+  </section>
+
+  <aside class="right-panel">
+    <div class="tabs">
+      <button class="tab active" data-tab="layers">Layers</button>
+      <button class="tab" data-tab="assets">Assets</button>
+      <button class="tab" data-tab="audio">Audio</button>
+    </div>
+    <div id="panelContent"></div>
+  </aside>
+</section>
+
+<section class="timeline">
+  <div class="timeline-head">
+    <strong>SCENE 01 · Opening</strong>
+    <span id="timecode">00:00:00</span>
+    <span class="spacer"></span>
+    <button id="play">▶ Play</button>
+    <button id="addScene">＋ Scene</button>
+  </div>
+  <div class="timeline-body">
+    <div class="track-labels" id="trackLabels"></div>
+    <div class="tracks" id="tracks"></div>
+  </div>
+</section>
+</main>
+
+<div class="modal hidden" id="modal">
+  <div class="modal-card">
+    <h2 id="modalTitle">Export</h2>
+    <p id="modalText"></p>
+    <button class="primary wide" id="closeModal">Done</button>
+  </div>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

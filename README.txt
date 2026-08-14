@@ -1,0 +1,1 @@
+Android project placeholder. The web studio in ../index.html is ready to wrap into an Android application with Capacitor.

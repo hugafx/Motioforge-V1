@@ -1,0 +1,9 @@
+{
+  "appId": "com.motionforge.studio",
+  "appName": "MotionForge Studio",
+  "webDir": "app",
+  "bundledWebRuntime": false,
+  "server": {
+    "cleartext": false
+  }
+}
